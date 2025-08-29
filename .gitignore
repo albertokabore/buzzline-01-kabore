@@ -1,13 +1,11 @@
-# This .gitignore file lists content that does NOT need to be tracked in GitHub project history
+﻿# Python
+__pycache__/
+*.pyc
 
-# Python virtual environment folder
+# Virtual env & VS Code
 .venv/
-
-# Visual Studio Code settings and workspace folder
 .vscode/
 
-# Compiled Python files
-__pycache__/
-
-# macOS system files
-.DS_Store
+# Logs (don’t commit runtime files)
+logs/
+*.log

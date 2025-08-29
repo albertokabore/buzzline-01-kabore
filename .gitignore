@@ -6,6 +6,6 @@ __pycache__/
 .venv/
 .vscode/
 
-# Logs (don’t commit runtime files)
+# Runtime logs (DO NOT COMMIT)
 logs/
 *.log
